@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TickScalper | XAUUSD専用・相場判定型EA</title>
   <link rel="stylesheet" href="../app/globals.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <main>
@@ -60,6 +61,13 @@
   (function () {
     var assertive = document.querySelector('[data-mode="assertive"]');
     if (assertive) assertive.click();
+  }());
+</script>
+<script>
+  (function () {
+    document.querySelectorAll('img[src^="../public/"]').forEach(function (image) {
+      image.src = image.getAttribute('src').replace('../public/', '');
+    });
   }());
 </script>
 </body>
