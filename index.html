@@ -35,7 +35,7 @@
 
   <div class="report-lightbox" id="report-lightbox" role="dialog" aria-modal="true" aria-label="バックテストレポート拡大表示" hidden><button type="button" class="lightbox-close" id="report-close">閉じる ×</button><img src="../public/backtest-report.png" alt="拡大したバックテストレポート"></div>
 
-  <section class="section flow-section"><div class="page-shell"><div class="center-heading"><p class="section-kicker">HOW TO START</p><h2>始める前に、<span>条件を確認する。</span></h2><p>XSの利用を希望される方には、公式LINEでXS利用用リンクをご案内します。XSを利用する前に、資金とロットの目安をご確認ください。</p></div><div class="flow-grid"><div class="flow-step"><b>01</b><img class="broker-logo" src="../public/xs-logo.png" alt="XS.com"><h3>XSで利用</h3><p>約定のしやすさや、先頭口座でもスプレッドが広がりにくい条件を重視し、XSを推奨しています。XS利用用リンクは公式LINEからご案内します。</p></div><div class="flow-connector"></div><div class="flow-step"><b>02</b><span class="flow-icon">⌁</span><h3>MT5にEAを設定</h3><p>VPS推奨。稼働時間と重要指標前後の停止ルールを決めます。</p></div><div class="flow-connector"></div><div class="flow-step"><b>03</b><span class="flow-icon">↗</span><h3>資金に合わせて運用</h3><p>ロットを決め、証拠金に余裕を持たせながら運用を見直します。</p></div></div><table class="operation-table"><thead><tr><th>資金の目安</th><th>ロット例</th><th>口座・位置づけ</th></tr></thead><tbody><tr><td>1〜2万円</td><td><strong>0.01〜0.02</strong></td><td>セント口座 / 少額で始める設定例</td></tr><tr><td>10万円以上</td><td><strong>0.1</strong></td><td>セント口座 / 資金に余裕を持たせる設定例</td></tr><tr><td>50万円以上</td><td><strong>資金に応じて調整</strong></td><td>プロ口座推奨 / 狭いスプレッドで、より利益を狙いたい方向け</td></tr></tbody></table><p class="small-center">資金とロットの組み合わせはあくまで設定例です。プロ口座のXS利用用リンクは公式LINEからご案内します。</p></div></section>
+  <section class="section flow-section"><div class="page-shell"><div class="center-heading"><p class="section-kicker">HOW TO START</p><h2>始める前に、<span>条件を確認する。</span></h2><p>XSの利用を希望される方には、公式LINEでXS利用用リンクをご案内します。XSを利用する前に、資金とロットの目安をご確認ください。</p></div><div class="flow-grid"><div class="flow-step"><b>01</b><img class="broker-logo" src="../public/xs-logo.png" alt="XS.com"><h3>XSで利用</h3><p>約定のしやすさや、セント口座でもスプレッドが広がりにくい条件を重視し、XSを推奨しています。XS利用用リンクは公式LINEからご案内します。</p></div><div class="flow-connector"></div><div class="flow-step"><b>02</b><span class="flow-icon">⌁</span><h3>MT5にEAを設定</h3><p>VPS推奨。稼働時間と重要指標前後の停止ルールを決めます。</p></div><div class="flow-connector"></div><div class="flow-step"><b>03</b><span class="flow-icon">↗</span><h3>資金に合わせて運用</h3><p>ロットを決め、証拠金に余裕を持たせながら運用を見直します。</p></div></div><table class="operation-table"><thead><tr><th>資金の目安</th><th>ロット例</th><th>口座・位置づけ</th></tr></thead><tbody><tr><td>1〜2万円</td><td><strong>0.01〜0.02</strong></td><td>セント口座 / 少額で始める設定例</td></tr><tr><td>10万円以上</td><td><strong>0.1</strong></td><td>セント口座 / 資金に余裕を持たせる設定例</td></tr><tr><td>50万円以上</td><td><strong>資金に応じて調整</strong></td><td>プロ口座推奨 / 狭いスプレッドで、より利益を狙いたい方向け</td></tr></tbody></table><p class="small-center">資金とロットの組み合わせはあくまで設定例です。プロ口座のXS利用用リンクは公式LINEからご案内します。</p></div></section>
 
   <section class="section apply-section" id="apply"><div class="page-shell apply-grid"><div class="apply-copy"><p class="section-kicker">CONTACT OFFICIAL LINE</p><h2>利用したいと思ったら、<br><span>LINEでご連絡ください。</span></h2><p>このLP内に、EAの特徴・検証条件・資金別の設定例・注意事項を掲載しています。内容をご確認のうえ、利用を希望される方は公式LINEからご連絡ください。ご不明点のご質問も受け付けています。</p><div class="apply-bullets"><span>✓ 利用希望のご連絡</span><span>✓ XS利用用リンクのご案内</span><span>✓ 設定や条件についてのご質問</span></div></div><div class="line-contact-card"><div class="line-contact-icon">LINE</div><p>このEAを利用したい方へ</p><strong>公式LINEに「利用希望」と送る</strong><a class="line-button line-button-large" href="https://lin.ee/6SOplhc" target="_blank" rel="noreferrer">利用希望をLINEで連絡 <span>↗</span></a><small>ご不明点がある場合も、LINEから直接お問い合わせください。</small></div></div></section>
 
@@ -68,6 +68,22 @@
     document.querySelectorAll('img[src^="../public/"]').forEach(function (image) {
       image.src = image.getAttribute('src').replace('../public/', '');
     });
+  }());
+</script>
+<script>
+  (function () {
+    var faqList = document.querySelector('.faq-list');
+    if (!faqList || faqList.querySelector('[data-faq="loss-cut"]')) return;
+    var detail = document.createElement('details');
+    detail.setAttribute('data-faq', 'loss-cut');
+    detail.innerHTML = '<summary>損切りは証拠金の何パーセントほどでされますか？<span>＋</span></summary><p>損切り幅はボラティリティによって変わります。過去の傾向では、セント口座で1万円・0.01ロットあたりの場合、1回の損切りは証拠金の12〜40％程度になることがあります。ボラティリティが大きい局面では、稀に損切り幅が大きくなる可能性もあります。これは単利運用の場合の目安で、複利運用では割合が低くなる傾向があります。</p><p>資金に対してロットを低く設定すれば、1回の損切りの割合も下がります。例えば、2万円あたり0.01ロットの場合は、6〜20％程度が目安です。損切り後に損失分を回復するまでには、過去の傾向ではおおよそ1週間ほどかかる場合があります。</p><p>プロ口座では、100万円あたり0.01ロットで12〜40％程度を目安とし、10万円の資金で0.1ロットの場合も同じ比率として計算します。いずれも過去の傾向に基づく参考値であり、将来の損失幅や回復期間を保証するものではありません。</p>';
+    faqList.appendChild(detail);
+  }());
+</script>
+<script>
+  (function () {
+    var detail = document.querySelector('[data-faq="loss-cut"]');
+    if (detail) detail.innerHTML = '<summary>損切りは証拠金の何パーセントほどでされますか？<span>＋</span></summary><p>損切り幅はボラティリティによって変わります。過去の傾向では、セント口座で1万円・0.01ロットあたりの場合、1回の損切りは証拠金の12〜40％程度になることがあります。ボラティリティが大きい局面では、稀に損切り幅が大きくなる可能性もあります。これは単利運用の場合の目安で、複利運用では割合が低くなる傾向があります。</p><p>資金に対してロットを低く設定すれば、1回の損切りの割合も下がります。例えば、2万円あたり0.01ロットの場合は6〜20％程度、セント口座で10万円・0.1ロットの場合は12〜40％程度が目安です。損切り後に損失分を回復するまでには、過去の傾向ではおおよそ1週間ほどかかる場合があります。</p><p>プロ口座では、100万円あたり0.01ロットで12〜40％程度を目安とします。いずれも過去の傾向に基づく参考値であり、将来の損失幅や回復期間を保証するものではありません。</p>';
   }());
 </script>
 </body>
