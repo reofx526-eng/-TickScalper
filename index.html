@@ -86,5 +86,16 @@
     if (detail) detail.innerHTML = '<summary>損切りは証拠金の何パーセントほどでされますか？<span>＋</span></summary><p>損切り幅はボラティリティによって変わります。過去の傾向では、セント口座で1万円・0.01ロットあたりの場合、1回の損切りは証拠金の12〜40％程度になることがあります。ボラティリティが大きい局面では、稀に損切り幅が大きくなる可能性もあります。これは単利運用の場合の目安で、複利運用では割合が低くなる傾向があります。</p><p>資金に対してロットを低く設定すれば、1回の損切りの割合も下がります。例えば、2万円あたり0.01ロットの場合は6〜20％程度、セント口座で10万円・0.1ロットの場合は12〜40％程度が目安です。損切り後に損失分を回復するまでには、過去の傾向ではおおよそ1週間ほどかかる場合があります。</p><p>プロ口座では、100万円あたり0.01ロットで12〜40％程度を目安とします。いずれも過去の傾向に基づく参考値であり、将来の損失幅や回復期間を保証するものではありません。</p>';
   }());
 </script>
+<script>
+  (function () {
+    var report = document.querySelector('.report-section');
+    if (!report || document.querySelector('.forward-proof')) return;
+    var section = document.createElement('section');
+    section.className = 'section forward-proof';
+    section.id = 'forward';
+    section.innerHTML = '<div class="page-shell"><a class="forward-card" href="https://www.myfxbook.com/members/reofx529/tickscalper/12142667" target="_blank" rel="noreferrer"><div><p class="section-kicker">REAL FORWARD</p><h2>リアルフォワードの<br><span>実績を見る。</span></h2><p>現在の運用状況や推移は、Myfxbookで公開しています。</p></div><span class="forward-cta-label">Myfxbookで実績を確認 <strong>↗</strong></span></a></div>';
+    report.insertAdjacentElement('afterend', section);
+  }());
+</script>
 </body>
 </html>
