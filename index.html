@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ゴールドEA・TickScalperの公開実績。初期100万円のバックテストで総損益10,190,391円。2026年11月の実運用では利益約85.4万円、出金約62.8万円を報告。検証条件、実運用の記録、出金動画を公開しています。">
+  <meta name="description" content="もっと、自由に使えるお金がほしいあなたへ。TickScalperはセント口座なら運用資金1〜2万円から利用できるゴールドEAです。本人の実運用利益約85.4万円・出金約62.8万円、100万円のバックテストで利益1,019万円の記録を公開。少額で始めたい方から、50万・100万円で考える方まで。">
   <meta name="theme-color" content="#10233c">
-  <title>TickScalper｜利益と出金の記録を公開するゴールドEA</title>
+  <title>TickScalper｜1〜2万円から始めるゴールドEA・利益と出金を公開</title>
   <style>
 :root { --ink: #111820; --ink-2: #1b2630; --paper: #f2f4f3; --paper-deep: #e7eceb; --muted: #6d7a7d; --gold: #c5a46d; --gold-light: #e3c78f; --line: rgba(20,34,40,.14); --white: #fbfcfb; }
 * { box-sizing: border-box; }
@@ -583,53 +583,131 @@ dialog.report-lightbox::backdrop { background: rgba(10,20,26,.5); }
 .account-history figcaption { margin-top: 10px; color: #3c586a; font-size: 14px; line-height: 1.8; }
 
 </style>
+<style>
+/* Japanese sales copy: financial aspirations, accessible entry, complete evidence. */
+.desire-hero .hero-grid { grid-template-columns: 1.12fr .88fr; align-items: center; gap: 48px; }
+.desire-hero .eyebrow { line-height: 1.8; font-size: 15px; letter-spacing: .015em; }
+.entry-tag { display: inline-block; margin: 0 0 22px; padding: 9px 15px; border: 1px solid #86c99d; border-radius: 8px; background: #e4fff0; color: #075d31; font-size: 16px; font-weight: 900; }
+.desire-hero h1 { font-size: clamp(42px, 4.8vw, 66px); line-height: 1.27; margin-bottom: 26px; letter-spacing: -.055em; }
+.desire-hero h1 em { color: #078944; }
+.hero-wish { max-width: 600px; color: #214867; font-size: 17px; line-height: 1.95; }
+.hero-wish p { margin-bottom: 17px; }
+.hero-entry { display: grid; gap: 4px; margin: 24px 0; padding: 15px 17px; border-left: 5px solid #08c85a; border-radius: 0 8px 8px 0; background: rgba(255,255,255,.8); color: #214867; }
+.hero-entry strong { color: #076a35; font-size: 21px; }
+.hero-entry span { font-size: 14px; }
+.desire-hero .hero-actions { gap: 12px; }
+.desire-hero .button { font-size: 15px; padding: 14px 18px; }
+.desire-hero .evidence-note { max-width: 590px; }
+.future-section { background: #fff; }
+.future-intro { max-width: 790px; }
+.future-intro h2 span, .capital-heading h2 span { color: #078944; }
+.future-intro .lead-text { color: #31566d; font-size: 19px; line-height: 2; }
+.future-scenes { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; margin-top: 40px; }
+.future-scenes article { min-width: 0; padding: 28px 24px; border: 1px solid #bdded5; border-top: 5px solid #07944c; border-radius: 14px; background: #f4fbf7; }
+.scene-label { color: #087641; font-size: 14px; font-weight: 900; }
+.future-scenes h3 { margin-bottom: 17px; color: #10233c; font-size: 23px; line-height: 1.65; }
+.future-scenes article > p:last-child { margin-bottom: 0; color: #31566d; font-size: 16px; line-height: 2; }
+.future-close { max-width: 890px; margin-top: 38px; color: #31566d; font-size: 17px; line-height: 2; }
+.future-close strong { color: #076a35; }
+.withdrawal-copy .lead-text { font-size: 23px; }
+.capital-section { background: #f4fbf7; }
+.capital-heading { max-width: 880px; }
+.capital-heading .lead-text { color: #214867; font-size: 19px; line-height: 1.95; }
+.capital-heading > p:last-child { color: #31566d; font-size: 17px; line-height: 1.95; }
+.capital-cards { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px; margin: 36px 0 30px; }
+.capital-card { display: flex; flex-direction: column; min-width: 0; padding: 26px 22px; border: 1px solid #aecfd4; border-radius: 16px; background: #fff; }
+.capital-entry { border: 3px solid #07944c; padding: 24px 20px; }
+.capital-larger { border-color: #bba667; background: #fffcef; }
+.capital-purpose { margin-bottom: 18px; color: #31566d; font-size: 14px; font-weight: 800; }
+.capital-card h3 { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px; margin-bottom: 20px; color: #076a35; font-size: 39px; font-weight: 900; line-height: 1.35; letter-spacing: -.05em; }
+.capital-card h3 span { font-size: 19px; }
+.capital-larger h3 { color: #826013; }
+.capital-message { min-height: 68px; color: #10233c; font-size: 20px; font-weight: 900; line-height: 1.7; }
+.capital-card > p:not(.capital-purpose):not(.capital-message) { color: #31566d; font-size: 16px; line-height: 1.95; }
+.capital-card > a { display: block; margin-top: auto; padding: 13px 10px; border: 1px solid #1467b5; border-radius: 8px; color: #1262a7; font-size: 14px; font-weight: 900; text-align: center; }
+.capital-entry > a { border-color: #07944c; background: #08c85a; color: #062e1b; }
+.capital-close { color: #31566d; font-size: 17px; line-height: 2; }
+.capital-close strong { color: #076a35; }
+.report-intro p { margin-bottom: 16px; }
+.report-intro strong { color: #10233c; font-size: 21px; }
+.capital-settings { background: #fff4c6; }
+.settings-lead { max-width: 890px; color: #31566d; font-size: 17px; line-height: 2; }
+.operation-table-wrap { overflow-x: auto; margin: 30px 0; border: 1px solid #dac578; border-radius: 12px; background: #fff; }
+.operation-table { width: 100%; margin: 0; border-collapse: collapse; }
+.operation-table th, .operation-table td { padding: 18px 20px; border-bottom: 1px solid #dfd4a7; color: #214867; font-size: 16px; white-space: normal; }
+.operation-table thead th { background: #ffe79b; color: #10233c; }
+.operation-table tbody th { min-width: 160px; background: #fffae9; font-weight: 900; }
+.settings-explanation { display: grid; grid-template-columns: 1fr 1fr; gap: 38px; margin-top: 34px; }
+.settings-explanation h3 { color: #10233c; font-size: 22px; line-height: 1.65; }
+.settings-explanation p { color: #31566d; font-size: 16px; line-height: 2; }
+.apply-copy > p { line-height: 2; }
+.apply-section h2 { font-size: clamp(30px,3.25vw,43px); line-height: 1.5; }
+.feature-card p { margin-bottom: 15px; }
+@media (max-width:1000px) { .desire-hero .hero-grid { gap: 30px; } .desire-hero h1 { font-size: 47px; } .future-scenes, .capital-cards { gap: 16px; } .capital-card { padding: 24px 18px; } .capital-entry { padding: 22px 16px; } .capital-card h3 { font-size: 34px; } }
+@media (max-width:900px) { .desire-hero .hero-grid { grid-template-columns: 1fr; gap: 22px; } .desire-hero h1 { font-size: clamp(41px,7.6vw,62px); } .future-scenes, .capital-cards { grid-template-columns: 1fr; } .capital-message { min-height: 0; } .capital-card h3 { font-size: 40px; } .capital-card > a { margin-top: 10px; } .settings-explanation { grid-template-columns: 1fr; gap: 22px; } }
+@media (max-width:560px) { .desire-hero .eyebrow { font-size: 14px; } .desire-hero h1 { font-size: clamp(34px,9.6vw,48px); } .entry-tag { padding: 8px 10px; font-size: 14px; } .hero-wish { font-size: 16px; } .hero-wish br { display: none; } .hero-entry strong { font-size: 20px; } .desire-hero .button { font-size: 15px; } .future-intro .lead-text { font-size: 17px; } .future-intro .lead-text br { display: none; } .future-scenes { margin-top: 28px; } .future-scenes article { padding: 24px 20px; } .future-scenes h3 { font-size: 23px; } .future-close { font-size: 16px; } .future-close br { display: none; } .capital-heading .lead-text { font-size: 17px; } .capital-heading .lead-text br { display: none; } .capital-card { padding: 25px 22px; } .capital-entry { padding: 23px 20px; } .capital-card h3 { font-size: 39px; } .capital-close { font-size: 16px; } .operation-table { min-width: 650px; display: table; } .operation-table th, .operation-table td { font-size: 15px; padding: 14px 16px; } .operation-table tbody th { min-width: 140px; } .apply-section h2 { font-size: 29px; } }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">本文へ移動</a>
 <main id="main-content">
   <header class="site-header">
     <a class="brand" href="#top" aria-label="TickScalper ホーム"><span class="brand-mark">T</span><span><strong>TickScalper</strong><small>XAUUSD専用 · MT5 EA</small></span></a>
-    <nav class="desktop-nav" aria-label="メインナビゲーション"><a href="#withdrawal">利益・出金実績</a><a href="#report">バックテスト</a><a href="#method">EAの特徴</a><a href="#faq">よくある質問</a></nav>
-    <a class="header-cta" href="#apply">利用方法を聞く</a>
+    <nav class="desktop-nav" aria-label="メインナビゲーション"><a href="#capital">1〜2万円から</a><a href="#withdrawal">利益・出金実績</a><a href="#report">検証結果</a><a href="#faq">よくある質問</a></nav>
+    <a class="header-cta" href="#apply">少額からの始め方</a>
   </header>
 
-  <section class="hero money-hero" id="top">
+  <section class="hero money-hero desire-hero" id="top">
     <div class="hero-grid page-shell">
       <div class="hero-copy">
-        <p class="eyebrow">稼ぐために、実績で選ぶ。 / TickScalper</p>
-        <p class="evidence-tag">バックテスト・過去の検証結果</p>
-        <h1>100万円から、<br>利益<span class="hero-number">1,019<span>万円。</span></span></h1>
-        <p class="hero-proof-line">7か月のバックテストで、総損益 <strong>＋10,190,391円。</strong></p>
-        <p class="hero-lead">2027年は、給与以外でも利益を狙いたい。<br>そう考えるあなたへ。ゴールドEA「TickScalper」の検証結果と、実際の口座での利益・出金記録を公開しています。</p>
-        <div class="hero-actions"><a class="button button-primary" href="#apply">TickScalperの利用方法を聞く</a><a class="button button-quiet" href="#withdrawal">出金動画を見る</a></div>
-        <p class="evidence-note">※バックテストは実運用と異なります。過去の検証・運用結果は、将来の利益を保証するものではありません。</p>
+        <p class="eyebrow">給料のほかにも、自由に使えるお金がほしいあなたへ。</p>
+        <p class="entry-tag">セント口座なら、運用資金1〜2万円から。</p>
+        <h1>もっと、<br>お金に余裕のある<br><em>毎日を。</em></h1>
+        <div class="hero-wish"><p>支払いを済ませても、口座にお金が残る。<br>欲しかったものを、値段だけで諦めなくていい。</p><p>そんな余裕を、給料とは別の利益でつくっていきたい。<br>その一歩を、ゴールドEA「TickScalper」で始めませんか。</p></div>
+        <p class="hero-entry"><strong>まずは1〜2万円から使えます。</strong><span>少額で始めたい方も、50万・100万円で考えたい方も。</span></p>
+        <div class="hero-actions"><a class="button button-primary" href="#apply">1〜2万円からの始め方を聞く</a><a class="button button-quiet" href="#withdrawal">利益と出金の記録を見る</a></div>
+        <p class="evidence-note">※1〜2万円はセント口座の運用資金の目安です。取引コスト・VPS費用などは別途かかる場合があります。利益や出金の金額は、資金・設定・相場状況で変わります。</p>
       </div>
       <aside class="money-proof" aria-labelledby="money-proof-title">
-        <div class="proof-topline"><span>レオ本人の公開運用記録</span><b>REAL ACCOUNT</b></div>
-        <h2 id="money-proof-title">実運用でも、<br><span>利益と出金を公開。</span></h2>
+        <div class="proof-topline"><span>レオ本人の実運用記録</span><b>2026年11月</b></div>
+        <h2 id="money-proof-title">実際に利益を出して、<br><span>出金しています。</span></h2>
         <dl class="proof-amounts">
           <div><dt>11月の利益</dt><dd><span>約</span>＋85.4<span>万円</span></dd></div>
-          <div class="withdrawn"><dt>11月の出金</dt><dd><span>約</span>62.8<span>万円</span></dd></div>
+          <div class="withdrawn"><dt>11月に出金した金額</dt><dd><span>約</span>62.8<span>万円</span></dd></div>
         </dl>
         <p class="proof-period">集計期間：2026年11月2日〜27日<br>円換算の目安：1ドル＝159円</p>
-        <p class="proof-context">約100万円規模の口座で、ロットを抑えながら運用している例です。</p>
-        <a class="proof-video-link" href="#withdrawal">出金の報告を動画で確認する</a>
+        <p class="proof-context">この実績は、約100万円規模の口座でロットを抑えて運用したときの記録です。</p>
+        <a class="proof-video-link" href="#withdrawal">利益と出金を、動画と履歴で見る</a>
       </aside>
     </div>
-    <div class="trust-strip"><div class="page-shell trust-inner"><b>実運用の記録</b><span>利益・出金を公開</span><i></i><b>バックテスト</b><span>元レポートを掲載</span><i></i><b>MT5 / XAUUSD</b></div></div>
+    <div class="trust-strip"><div class="page-shell trust-inner"><b>1〜2万円から利用可能</b><i></i><b>実口座の利益・出金を公開</b><i></i><b>MT5 / ゴールド専用EA</b></div></div>
+  </section>
+
+
+  <section class="section future-section" id="future">
+    <div class="page-shell">
+      <div class="future-intro"><p class="section-kicker">2027年、もっと自由に使えるお金を。</p><h2>もし、給料とは別に<br><span>使えるお金が増えたら。</span></h2><p class="lead-text">家賃に、カードの支払いに、毎月の生活費。<br>給料が入っても、支払いを済ませたらほとんど残らない。<br>「もう少しお金に余裕があれば」と思うことはありませんか。</p></div>
+      <div class="future-scenes" aria-label="お金に余裕のある暮らしを考える場面">
+        <article><p class="scene-label">月末の口座にも、余裕がある。</p><h3>次の給料日まで、<br>残高ばかり気にしない。</h3><p>固定費を払っても、手元にお金が残っている。急な出費があっても、今月の生活を細かく削らずに済む。そんな余裕があったら、気持ちも変わるはずです。</p></article>
+        <article><p class="scene-label">欲しかったものに、手が届く。</p><h3>「高いからやめよう」を、<br>少しずつ減らしていく。</h3><p>買い替えたかったスマホも、前から気になっていた服も。値札を見るたびに諦めるのではなく、自分のために使えるお金を持ちたいと思いませんか。</p></article>
+        <article><p class="scene-label">大切な人にも、お金を使える。</p><h3>家族との外食で、<br>値段ばかり気にしない。</h3><p>少し良いお店に行く。誕生日に、喜んでもらえる贈り物を選ぶ。使えるお金が増えれば、大切な人のためにできることも広がります。</p></article>
+      </div>
+      <div class="future-close"><p>目指したいのは、<strong>お金のことで我慢する回数を減らせる毎日。</strong></p><p>そのためにEAを使うなら、確かめたいのは実際の利益と出金です。<br>TickScalperでは、僕自身の口座でどうなったのかを、履歴と動画で公開しています。</p></div>
+    </div>
   </section>
 
   <section class="section withdrawal-section" id="withdrawal">
     <div class="page-shell">
       <div class="section-heading">
-        <div><p class="section-kicker">利益・出金の公開記録</p><h2>11月の利益、約85.4万円。<br><span>約62.8万円を、出金。</span></h2></div>
+        <div><p class="section-kicker">本人が実際に動かしている口座の記録</p><h2>約62.8万円。<br><span>あなたなら、何に使いますか。</span></h2></div>
         <p class="heading-note">2026年11月2日〜27日の記録。<br>TickScalper単体の実運用結果です。</p>
       </div>
       <div class="withdrawal-grid">
         <div class="withdrawal-copy">
-          <p class="lead-text">「利益が出た」の、その先まで。</p>
-          <p>TickScalperを実際の口座で動かし、11月は約85.4万円の利益に。同じ月に、合計約62.8万円を出金した記録を公開しています。</p>
-          <p>運用口座は約100万円規模。ロットを抑えながら、利益の一部を引き出す運用をしています。金額だけでなく、履歴も見て判断してください。</p>
+          <p class="lead-text">11月の利益は約85.4万円。<br>そのうち約62.8万円を、実際に出金しました。</p>
+          <p>僕自身、約100万円規模の口座で、ロットを抑えながらTickScalperを動かしています。2026年11月2日〜27日の運用では、約85.4万円の利益になりました。</p>
+          <p>11月7日に約31.8万円、27日に約31.0万円。合わせて約62.8万円を口座から引き出しています。利益の一部は手元に戻し、残りは口座に残して運用を続けています。</p>
+          <p>「本当に利益が出ているのか」「出金までできているのか」。気になるところだと思います。動画には実際の履歴を載せていますので、ご自身の目で確かめてください。</p>
           <dl class="withdrawal-ledger">
             <div><dt>11月7日の出金</dt><dd>200,000セント <span>約31.8万円</span></dd></div>
             <div><dt>11月27日の出金</dt><dd>195,000セント <span>約31.0万円</span></dd></div>
@@ -657,7 +735,21 @@ dialog.report-lightbox::backdrop { background: rgba(10,20,26,.5); }
     </div>
   </section>
 
-  <section class="section line-section" id="line-contact"><div class="page-shell"><div class="line-banner"><div><p>このEAを、自分の口座でも使ってみたい。</p><small>利用条件や、資金に合わせた口座・設定の確認は公式LINEへ。</small></div><a class="line-button" href="https://lin.ee/6SOplhc" target="_blank" rel="noopener noreferrer">「利用希望」と送る</a></div></div></section>
+  <section class="section line-section" id="line-contact"><div class="page-shell"><div class="line-banner"><div><p>「使ってみたい。でも、まずは少額から」でも大丈夫です。</p><small>セント口座なら1〜2万円から。公式LINEで始め方をご案内します。</small></div><a class="line-button" href="https://lin.ee/6SOplhc" target="_blank" rel="noopener noreferrer">少額からの始め方を聞く</a></div></div></section>
+
+
+  <section class="section capital-section" id="capital">
+    <div class="page-shell">
+      <div class="capital-heading"><p class="section-kicker">始める金額は、ご自身の余裕資金に合わせて。</p><h2>100万円がなくても、始められます。<br><span>まずは1〜2万円から。</span></h2><p class="lead-text">大きな実績を見ると、「まとまったお金がないと無理なのか」と感じるかもしれません。<br>TickScalperは、セント口座なら1〜2万円程度の運用資金から利用できます。</p><p>最初は少額で、実際にどんな取引をするのかを確かめる。慣れてきたら、無理のない範囲で運用の仕方を考える。そんな始め方もできます。</p></div>
+      <div class="capital-cards">
+        <article class="capital-card capital-entry"><p class="capital-purpose">まずは少額で使ってみたい方</p><h3>1〜2<span>万円から</span></h3><p class="capital-message">自分の口座で、<br>EAの取引を体験する。</p><p>大きなお金を用意する前に、どのように売買し、損益が動くのかを知りたい方へ。セント口座を使って、少額から始められます。</p><a href="#apply">1〜2万円からの始め方を聞く</a></article>
+        <article class="capital-card"><p class="capital-purpose">余裕を持って運用を考えたい方</p><h3>10〜30<span>万円</span></h3><p class="capital-message">用意できる資金で、<br>自分に合う続け方を考える。</p><p>生活費と分けて運用に回せるお金がある方は、資金とロットの組み合わせを確認しましょう。少額から始めて、この資金帯での運用を検討することもできます。</p><a href="#settings">資金とロットの目安を見る</a></article>
+        <article class="capital-card capital-larger"><p class="capital-purpose">まとまった資金で運用を考える方</p><h3>50万・100<span>万円以上</span></h3><p class="capital-message">利益を狙う方法を、<br>実績と条件から考える。</p><p>プロ口座も含め、資金に合わせた口座と設定をご確認ください。初期100万円のバックテストと、約100万円規模の実運用記録も検討材料になります。</p><a href="#report">100万円の検証結果を見る</a></article>
+      </div>
+      <p class="capital-close">1〜2万円から使いたい方も、最初から50万・100万円で考えたい方も。<br><strong>公式LINEで「利用希望」と送っていただければ、ご利用方法をご案内します。</strong></p>
+      <p class="evidence-note">記載額は運用資金の目安です。EAの提供条件、取引コスト、VPS費用は別途ご確認ください。資金が大きいほど一定の利益を得られる、という意味ではありません。</p>
+    </div>
+  </section>
 
   <section class="section report-section" id="report">
     <div class="page-shell">
@@ -667,7 +759,7 @@ dialog.report-lightbox::backdrop { background: rgba(10,20,26,.5); }
         <div class="backtest-profit"><span>バックテストの総損益</span><strong>＋1,019<span>万円</span></strong><small>正確な値：＋10,190,391円 / ＋1,019.04%</small></div>
         <div><span>初期証拠金＋総損益</span><strong>1,119<span>万円</span></strong><small>計算値：11,190,391円</small></div>
       </div>
-      <p class="report-intro">利益だけを抜き出した数字ではありません。元のレポートには、取引回数、損失、ドローダウンも記載されています。どんな変動を経てこの結果になったのか、原資料で確かめてください。</p>
+      <div class="report-intro"><p><strong>100万円という資金で、どこまで利益を積み上げられたのか。</strong></p><p>掲載している7か月のバックテストでは、総損益は10,190,391円。初期証拠金を加えると、残高は11,190,391円になる計算です。</p><p>50万・100万円といった、まとまった資金での運用を考える方にも見ていただきたい検証結果です。取引回数や損益の上下、どの程度の下落があったのかも、元のレポートで確認できます。</p></div>
       <div class="report-layout">
         <div class="report-data">
           <dl class="report-facts">
@@ -690,27 +782,41 @@ dialog.report-lightbox::backdrop { background: rgba(10,20,26,.5); }
 
   <section class="section forward-proof" id="forward"><div class="page-shell"><a class="forward-card" href="https://www.myfxbook.com/members/reofx529/tickscalper/12142667" target="_blank" rel="noopener noreferrer"><div><p class="section-kicker">リアル口座の公開ページ</p><h2>実際の運用推移も、<br><span>自分の目で確かめる。</span></h2><p>Myfxbookで公開している口座の実績はこちら。</p></div><span class="forward-cta-label">Myfxbookで運用推移を見る</span></a></div></section>
 
-  <section class="section intro-section" id="concept"><div class="page-shell narrow-grid"><div><p class="section-kicker">2027年、収入の選択肢を増やす</p><h2>給料のほかに、<br><span>利益を狙う選択肢を。</span></h2></div><div class="intro-copy"><p class="lead-text">50万円、100万円。<br>その資金で、何を目指すか。</p><p>株の値上がりを待つ投資に加えて、ゴールドを自動で売買する方法もあります。TickScalperは、短い売買を繰り返し、1回ごとの利益を積み上げることを狙うEAです。</p><p>2027年は、給与以外からも利益を得たい。そう思うなら、まずは公開している利益と損失、出金履歴を見てください。</p><div class="quote-line">資金50万円から検討したい方も、100万円での運用を考えている方も。<br><strong>自分の資金で使う条件を、公式LINEで確認できます。</strong></div></div></div></section>
+  <section class="section intro-section" id="concept"><div class="page-shell narrow-grid"><div><p class="section-kicker">自分が働いている時間にも、取引の機会を。</p><h2>給料とは別の利益を、<br><span>自動売買で目指す。</span></h2></div><div class="intro-copy"><p class="lead-text">もっとお金を増やしたい。<br>でも、毎日ずっとチャートを見ている時間は取れない。</p><p>本業がある方も、家事や育児で忙しい方もいると思います。TickScalperは、MT5上で相場を判定し、売買を行うEAです。自分で一つひとつ注文する代わりに、設定したルールに沿って取引を行います。</p><p>株の値上がり益を狙う方法に加えて、ゴールドの値動きを繰り返し売買する方法もあります。TickScalperのバックテストでは、7か月に41,047回の取引を行っています。</p><p>僕も自分の口座で使い、その結果を公開しています。2027年は、給料とは別の利益も目指したい。そう思う方にこそ、利益と出金の記録を見てほしいと思っています。</p><div class="quote-line">使い始めるのは、1〜2万円からでも大丈夫です。<br><strong>まずは自分の口座で、EAの取引を知るところから始められます。</strong></div></div></div></section>
 
-  <section class="section method-section" id="method"><div class="page-shell"><div class="section-heading"><div><p class="section-kicker">利益を狙うための売買設計</p><h2>ゴールドの値動きを、<br><span>売買の機会に。</span></h2></div><p class="heading-note">TickScalperは、MT5で稼働するXAUUSD専用のEAです。</p></div><div class="feature-grid"><article class="feature-card feature-wide"><div class="feature-number" aria-hidden="true">01</div><div><h3>トレンドとレンジで、売買を切り替える</h3><p>相場の状態を判定し、トレンドでは順張り、レンジでは逆張りを使います。ひとつの売買方法を、どんな相場でも使い続ける設計ではありません。</p><div class="mini-tags"><span>相場判定</span><span>順張り・逆張り</span></div></div><div class="state-diagram" aria-hidden="true"><span class="state active">TREND</span><div class="state-arrow">↕</div><span class="state">RANGE</span></div></article><article class="feature-card"><div class="feature-number" aria-hidden="true">02</div><h3>レンジでは、ナンピンで利確を狙う</h3><p>レンジの逆張りでは、ナンピンとロット倍率を使用します。値が戻る場面で、保有ポジションをまとめて決済することを狙います。トレンドモードではナンピンを行いません。</p></article><article class="feature-card"><div class="feature-number" aria-hidden="true">03</div><h3>損切りと、その後の取引制限</h3><p>損切り機能を備え、損切りした方向の取引を一定時間休止します。損切りがあっても資金全体の損失を防げるとは限らないため、ロットと証拠金の組み合わせが重要です。</p></article></div></div></section>
+  <section class="section method-section" id="method"><div class="page-shell"><div class="section-heading"><div><p class="section-kicker">TickScalperが、どのように利益を狙うのか。</p><h2>ゴールドの値動きで、<br><span>売買を繰り返すEAです。</span></h2></div><p class="heading-note">対応はMT5・ゴールド（XAUUSD）。相場の状態に合わせて取引方法を変えます。</p></div><div class="feature-grid">
+      <article class="feature-card feature-wide"><div class="feature-number" aria-hidden="true">01</div><div><h3>トレンドか、レンジか。相場に合わせて売買を変える。</h3><p>一方向に進む相場と、一定の範囲を行き来する相場では、利益を狙いやすい売買も変わります。TickScalperは相場の状態を判定し、トレンドでは順張り、レンジでは逆張りを使います。</p><p>値動きがどの方向にも同じように続くと決めつけず、そのときの相場に合わせて取引する設計です。</p><div class="mini-tags"><span>相場の状態を判定</span><span>順張り・逆張り</span></div></div><div class="state-diagram" aria-hidden="true"><span class="state active">TREND</span><div class="state-arrow">↕</div><span class="state">RANGE</span></div></article>
+      <article class="feature-card"><div class="feature-number" aria-hidden="true">02</div><h3>レンジでは、ナンピンを使って利確を狙います。</h3><p>レンジの逆張りでは、ナンピンとロット倍率を使用します。値が戻ったときに、複数のポジションをまとめて決済することを狙います。</p><p>トレンドの順張りモードでは、ナンピンを行いません。相場によって使い方を変えています。</p></article>
+      <article class="feature-card"><div class="feature-number" aria-hidden="true">03</div><h3>損切りを入れ、負けた方向の取引をいったん休みます。</h3><p>想定と違う値動きが続いた場合に備え、損切り機能を搭載しています。損切り後は、その方向の取引を一定時間休み、連続したエントリーを抑えます。</p><p>損失を避けきれる仕組みではないため、資金に対してロットを大きくしすぎないことも大切です。</p></article>
+    </div></div></section>
 
-  <section class="section flow-section" id="start"><div class="page-shell"><div class="center-heading"><p class="section-kicker">利用までの流れ</p><h2>自分の口座で、<span>運用を始めるには。</span></h2><p>TickScalperは、現在XSの専用リンク（IB経由）でご提供しています。利用希望は公式LINEへお送りください。</p></div><div class="flow-grid"><div class="flow-step"><b>01</b><span class="flow-icon">LINE</span><h3>「利用希望」と送る</h3><p>資金の目安や口座条件を確認し、専用リンクの案内を受け取ります。</p></div><div class="flow-connector" aria-hidden="true"></div><div class="flow-step"><b>02</b><img class="broker-logo" src="data:image/png;base64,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" alt="XS.com" loading="lazy"><h3>専用リンクから口座を開設</h3><p>既にXS口座をお持ちの場合も、案内する専用リンクからの新規口座が必要です。</p></div><div class="flow-connector" aria-hidden="true"></div><div class="flow-step"><b>03</b><span class="flow-icon">MT5</span><h3>EAを設置して、稼働を確認</h3><p>口座と資金に合わせたロットを確認し、MT5に設定します。VPSでの稼働を推奨しています。</p></div></div><p class="small-center">MT5の基本的なEA設置・操作が必要です。EAの設置代行は行っていません。</p></div></section>
 
-  <section class="section apply-section" id="apply"><div class="page-shell apply-grid"><div class="apply-copy"><p class="section-kicker">TickScalperを使いたい方へ</p><h2>実績を見て、<br><span>使ってみたいと思ったら。</span></h2><p>公式LINEで「利用希望」と送ってください。利用条件、専用口座の開設方法、設定についてご案内します。</p><div class="apply-bullets"><span>利用条件・提供方法の確認</span><span>XS専用リンクのご案内</span><span>資金に合わせた口座・設定の確認</span></div></div><div class="line-contact-card"><div class="line-contact-icon">LINE</div><p>2027年、給与以外でも利益を狙うあなたへ。</p><strong>「TickScalper 利用希望」<br>と送ってください。</strong><a class="line-button line-button-large" href="https://lin.ee/6SOplhc" target="_blank" rel="noopener noreferrer">公式LINEで利用方法を確認する</a><small>資金50万円・100万円で検討している方も、<br>口座と設定の条件をご確認ください。</small></div></div></section>
+  <section class="section settings-section capital-settings" id="settings"><div class="page-shell"><div class="section-heading"><div><p class="section-kicker">少額からでも、資金を用意できる方でも。</p><h2>いくらで始めるか。<br><span>どのくらいのロットで使うか。</span></h2></div><p class="heading-note">口座の種類と、資金に対するロットで損益の動き方は変わります。</p></div><p class="settings-lead">同じTickScalperでも、少額で動きを確かめたい方と、まとまった資金で運用したい方では、選ぶ口座や設定が変わってきます。これまで案内している設定例は、次のとおりです。</p>
+    <div class="operation-table-wrap"><table class="operation-table"><thead><tr><th scope="col">運用資金の目安</th><th scope="col">口座・ロットの設定例</th><th scope="col">始め方</th></tr></thead><tbody><tr><th scope="row">1〜2万円</th><td>セント口座 / 0.01〜0.02ロット</td><td>少額でEAの取引を確かめたい方へ</td></tr><tr><th scope="row">10万円以上</th><td>セント口座 / 0.1ロット</td><td>資金に合わせた設定を確認して運用</td></tr><tr><th scope="row">50万・100万円以上</th><td>プロ口座も含めて、口座とロットを確認</td><td>まとまった資金での運用を考える方へ</td></tr></tbody></table></div>
+    <div class="settings-explanation"><div><h3>小さく始めてから、続け方を考えても大丈夫です。</h3><p>最初から大きな資金を用意する必要はありません。少額で動きを見て、自分がどの程度の損益の変動を受け入れられるかを知り、そのうえで続け方を考えることもできます。</p></div><div><h3>資金を用意できる方は、ロットとの組み合わせも大切です。</h3><p>僕自身は約100万円規模の口座でロットを抑えて運用しています。用意できる資金を、そのまま大きな取引量にする必要はありません。資金に対するロットを確認したうえで始めてください。</p></div></div>
+    <p class="evidence-note">上記は、これまで案内している設定例です。推奨利益額や損失の上限を示すものではありません。口座の仕様や相場状況によって条件は変わります。具体的な利用条件は、公式LINEでご確認ください。</p></div></section>
 
-  <section class="section faq-section" id="faq"><div class="page-shell faq-layout"><div><p class="section-kicker">利用前の確認</p><h2>よくある質問</h2></div><div class="faq-list">
-    <details open><summary>11月の利益と出金は、TickScalperだけの数字ですか？<span>＋</span></summary><p>はい。利益約85.4万円は2026年11月2日〜27日、出金約62.8万円は同月のTickScalper単体の記録です。円の金額は1ドル＝159円で換算しています。動画には別のEAも登場しますが、2つのEAの合算利益をTickScalperの実績として掲載していません。出金額は利益に加算する数字ではありません。</p></details>
-    <details><summary>100万円があれば、同じ利益が出るのですか？<span>＋</span></summary><p>同じ利益を見込めるという意味ではありません。利益10,190,391円は、初期証拠金100万円で行った過去のバックテストの結果です。実運用では相場、口座条件、設定、稼働のさせ方によって損益が変わります。</p></details>
-    <details><summary>50万円でも検討できますか？<span>＋</span></summary><p>資金50万円で検討している方も、公式LINEで口座種類とロットの条件をご確認ください。100万円のバックテストの半分の利益になる、生活費を賄える、といった意味ではありません。</p></details>
-    <details><summary>動画の運用資金とロットは、どういう例ですか？<span>＋</span></summary><p>約100万円規模の口座で、ロットを抑えながら運用している本人の例です。ページ内のバックテストとは口座・設定・期間が異なります。ロットによって利益額も損失額も変わるため、自分の口座で同じ金額になるとは限りません。</p></details>
-    <details><summary>ナンピン・マーチンは使いますか？<span>＋</span></summary><p>レンジの逆張りモードでは、ナンピンとロット倍率を使用します。トレンドモードではナンピンを行いません。損切り機能はありますが、相場急変やロット設定によって大きな損失が出る可能性があります。</p></details>
-    <details><summary>EAを置いたら、完全放置できますか？<span>＋</span></summary><p>稼働状況、証拠金、重要指標などの確認が必要です。完全放置を前提にせず、必要に応じて停止・設定の見直しを行ってください。</p></details>
-    <details><summary>初心者でも使えますか？ 設置代行はありますか？<span>＋</span></summary><p>MT5の基本的なEA設置・操作ができることが必要です。EAの設置代行は行っていません。利用前に、ナンピンやロットと証拠金の関係を確認してください。</p></details>
-    <details><summary>すでに持っているXS口座で使えますか？<span>＋</span></summary><p>利用希望の方には、公式LINEから専用リンクをご案内します。既存口座をお持ちの場合も、専用リンクからの新規口座開設が必要です。手続きの詳細は案内時にご確認ください。</p></details>
+  <section class="section flow-section" id="start"><div class="page-shell"><div class="center-heading"><p class="section-kicker">「始めたい」と思ったら、公式LINEへ。</p><h2>1〜2万円からの始め方も、<br><span>順番にご案内します。</span></h2><p>TickScalperは、現在XSの専用リンク（IB経由）でご提供しています。まずは公式LINEに「利用希望」と送ってください。</p></div><div class="flow-grid"><div class="flow-step"><b>01</b><span class="flow-icon">LINE</span><h3>用意できる資金と、利用希望を伝える</h3><p>「まずは1〜2万円から使いたい」「50万・100万円で考えている」。そのままお伝えください。利用条件や口座についてご案内します。</p></div><div class="flow-connector" aria-hidden="true"></div><div class="flow-step"><b>02</b><img class="broker-logo" src="data:image/png;base64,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" alt="XS.com" loading="lazy"><h3>案内する専用リンクから口座を開設</h3><p>既にXS口座をお持ちの場合も、案内する専用リンクからの新規口座開設が必要です。必要な手続きは、ご利用時にご確認ください。</p></div><div class="flow-connector" aria-hidden="true"></div><div class="flow-step"><b>03</b><span class="flow-icon">MT5</span><h3>EAを設定し、稼働を確認する</h3><p>資金と口座に合ったロットを確認し、MT5へ設定します。ご自身でEAを設置・操作できることが必要です。VPSでの稼働を推奨しています。</p></div></div><p class="small-center">EAの設置代行は行っていません。運用資金とは別に、取引コストやVPS利用料などがかかる場合があります。</p></div></section>
+
+  <section class="section apply-section" id="apply"><div class="page-shell apply-grid"><div class="apply-copy"><p class="section-kicker">2027年、お金に余裕のある毎日を目指して。</p><h2>「もっと使えるお金がほしい」<br><span>その気持ちから、始めませんか。</span></h2><p>給料のほかにも利益を目指したい。今より自由に使えるお金を増やしたい。TickScalperに興味を持った方は、公式LINEで「利用希望」と送ってください。</p><p>まずは1〜2万円からという方も、まとまった資金での運用を考えている方も、ご利用の案内を受けられます。ご自身で用意できる余裕資金の目安も、一緒にお伝えください。</p><div class="apply-bullets"><span>1〜2万円から始める場合のご案内</span><span>50万・100万円で考える方の口座・条件の確認</span><span>XS専用リンクと、EA利用方法のご案内</span></div></div><div class="line-contact-card"><div class="line-contact-icon">LINE</div><p>まずは少額からでも、大丈夫です。</p><strong>「TickScalper 利用希望」<br>と送ってください。</strong><a class="line-button line-button-large" href="https://lin.ee/6SOplhc" target="_blank" rel="noopener noreferrer">1〜2万円からの始め方を聞く</a><small>50万・100万円での運用を考えている方も、<br>同じLINEからお問い合わせいただけます。</small></div></div></section>
+
+  <section class="section faq-section" id="faq"><div class="page-shell faq-layout"><div><p class="section-kicker">始める前に、気になることを。</p><h2>よくある質問</h2></div><div class="faq-list">
+    <details open><summary>1〜2万円からでも使えますか？<span>＋</span></summary><p>はい。セント口座なら、1〜2万円程度の運用資金から利用できます。いきなり大きな金額を用意する必要はありません。まずは少額でEAの取引を確かめたい方も、公式LINEに「利用希望」とお送りください。口座条件や設定例をご案内します。</p></details>
+    <details><summary>100万円が必要ということではないのですか？<span>＋</span></summary><p>100万円は、掲載しているバックテストの初期証拠金や、本人の実運用口座の規模です。利用するための最低金額ではありません。少額ならセント口座、まとまった資金ならプロ口座も含めて、口座とロットの条件をご確認いただけます。</p></details>
+    <details><summary>50万・100万円で始めたい場合も案内してもらえますか？<span>＋</span></summary><p>はい。最初からまとまった資金での運用を考えている方も、公式LINEでその旨をお伝えください。資金に合わせた口座や設定の条件をご確認いただけます。資金が大きければ一定の利益が出る、という意味ではありません。</p></details>
+    <details><summary>1〜2万円で、動画と同じくらい利益が出ますか？<span>＋</span></summary><p>掲載している11月の実績は、約100万円規模の口座で、ロットを抑えて運用した本人の記録です。1〜2万円で同じ利益になるという意味ではありません。損益は、資金・口座・ロット・相場状況によって変わります。</p></details>
+    <details><summary>EAの利用に、運用資金以外のお金はかかりますか？<span>＋</span></summary><p>1〜2万円は、セント口座での運用資金の目安です。EAの提供条件は、公式LINEでご確認ください。また、取引コストやVPS利用料などが別途かかる場合があります。</p></details>
+    <details><summary>初心者でも使えますか？ 設置代行はありますか？<span>＋</span></summary><p>少額から利用できますが、MT5の基本的なEA設置・操作ができることが必要です。EAの設置代行は行っていません。ナンピンや、ロットと証拠金の関係も確認したうえでご利用ください。</p></details>
+    <details><summary>取引は自動でしてくれますか？<span>＋</span></summary><p>MT5上での売買はEAが自動で行います。稼働状況、証拠金、重要指標などの確認は必要です。必要に応じて停止や設定の見直しを行いながら運用してください。</p></details>
+    <details><summary>ナンピン・マーチンは使いますか？<span>＋</span></summary><p>レンジの逆張りモードでは、ナンピンとロット倍率を使用します。トレンドの順張りモードではナンピンを行いません。相場の状態に応じて、取引のしかたを切り替えます。</p></details>
+    <details><summary>損切りはありますか？ 大きな損失が出ることはありますか？<span>＋</span></summary><p>損切り機能があります。また、損切り後には同じ方向の取引を一定時間休止します。ただし、急変時には想定以上の損失が出たり、資金を失ったりする可能性もあります。資金に対してロットを大きくしすぎず、生活に必要なお金と分けた余裕資金で運用してください。</p></details>
+    <details><summary>11月の利益と出金は、TickScalperだけの数字ですか？<span>＋</span></summary><p>はい。利益約85.4万円は2026年11月2日〜27日、出金約62.8万円は同月のTickScalper単体の記録です。円換算は1ドル＝159円です。動画には別のEAも登場しますが、こちらに掲載している数字は合算ではありません。</p></details>
+    <details><summary>バックテストでは、どのくらい利益が出ていますか？<span>＋</span></summary><p>初期証拠金100万円で行った7か月の過去検証では、総損益は10,190,391円でした。実運用では、相場や取引条件、設定によって結果が変わります。検証結果と同じ利益を見込めるという意味ではありません。</p></details>
+    <details><summary>すでに持っているXS口座で使えますか？<span>＋</span></summary><p>利用希望の方には、公式LINEから専用リンクをご案内します。既存口座をお持ちの場合も、専用リンクからの新規口座開設が必要です。現在はXSのみでご提供しています。</p></details>
   </div></div></section>
 
   <footer class="footer"><div class="page-shell footer-inner"><div class="brand footer-brand"><span class="brand-mark">T</span><span><strong>TickScalper</strong><small>XAUUSD専用 · MT5 EA</small></span></div><div class="footer-links"><a href="#withdrawal">利益・出金</a><a href="#report">バックテスト</a><a href="#apply">利用方法</a></div><p>FX・自動売買には元本を失うリスクがあります。掲載したバックテスト、実運用結果、出金報告は過去の記録であり、将来の利益を保証しません。余裕資金で運用し、利用条件をご確認ください。</p><small>© 2026 TickScalper. All rights reserved.</small></div></footer>
-  <a class="floating-cta" href="https://lin.ee/6SOplhc" target="_blank" rel="noopener noreferrer">LINEで利用方法を確認</a>
+  <a class="floating-cta" href="https://lin.ee/6SOplhc" target="_blank" rel="noopener noreferrer">1〜2万円からの始め方を聞く</a>
 </main>
 <script>
 (function () {
